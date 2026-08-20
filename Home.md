@@ -4,5 +4,5 @@
 * [CSVPP言語マニュアル.xlsx](https://github.com/user-attachments/files/31252980/CSVPP.xlsx)
 * [CSVPP言語リファレンス.xlsx](https://github.com/user-attachments/files/31252981/CSVPP.xlsx)
 
-### [インストーラー無し版]
+### [カレントバージョン]
 * [csvpp_system_177a.zip](https://github.com/user-attachments/files/31253106/csvpp_system_177a.zip)
