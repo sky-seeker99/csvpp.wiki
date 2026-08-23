@@ -27,7 +27,7 @@
 * Microsoft Excel	
 
 ## ライセンス
-* プログラム及び、ドキュメントは GNU General Public License version 2.0 のライセンスに従います。
+ プログラム及び、ドキュメントは GNU General Public License version 2.0 のライセンスに従います。
 
 ## マニュアル
 * [CSVPP言語マニュアル](https://github.com/user-attachments/files/31342409/CSVPP_LanguageManual.xlsx) ... 2026.8.23
