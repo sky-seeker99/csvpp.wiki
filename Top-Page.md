@@ -22,9 +22,12 @@
  * コード生成の自動化による作業効率化
  * 大規模プロジェクトでの品質向上に寄与
 
-### 動作環境		
+## 動作環境		
 * Microsoft Windows 10 / 11	
 * Microsoft Excel	
+
+## ライセンス
+* プログラム及び、ドキュメントは GNU General Public License version 2.0 のライセンスに従います。
 
 ## マニュアル
 * [CSVPP言語マニュアル](https://github.com/user-attachments/files/31342409/CSVPP_LanguageManual.xlsx) ... 2026.8.23
